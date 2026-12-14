@@ -31,9 +31,3 @@ A responsive React landing page showcasing the **Magic Guards** performance trou
 - **Node.js** (v18 or higher recommended)
 - **npm**
 
-### Installation & Local Development
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/magic-guards-homepage.git
-   cd magic-guards-homepage
