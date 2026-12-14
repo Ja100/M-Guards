@@ -1,1 +1,58 @@
-@import "tailwindcss";
+/* @import "tailwindcss"; */
+
+:root {
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  color: #14151d;
+  background: #f2f1f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --ink: #131522;
+  --lavender: #a0a5d7;
+  --footer: #141626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #f5ca72;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #c4c5ed;
+}

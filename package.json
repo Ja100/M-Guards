@@ -1,5 +1,5 @@
 {
-  "name": "react-template",
+  "name": "magic-guards",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -27,5 +27,17 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
     "vite": "^8.0.12"
-  }
+  },
+  "description": "Discover extraordinary magicians, captivating performers, and unforgettable live illusions.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ja100/M-Guards.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ja100/M-Guards/issues"
+  },
+  "homepage": "https://github.com/Ja100/M-Guards#readme"
 }
