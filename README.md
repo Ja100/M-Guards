@@ -1,16 +1,39 @@
-# React + Vite
+# Magic Guards — Homepage
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Discover extraordinary magicians, captivating performers, and unforgettable live illusions.
 
-Currently, two official plugins are available:
+A responsive React landing page showcasing the **Magic Guards** performance troupe, featuring an interactive hero carousel, troupe introduction, featured performer profiles, and a booking/contact inquiry form.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Responsive Hero Carousel:** Full-width showcase highlighting live performances and illusions across desktop and mobile viewports.
+- **About Us Section:** Overview of the Magic Guards troupe, their craft, and stage experience.
+- **Meet the Guards (Performer Cards):** Interactive grid profiling individual magicians and their signature specialties.
+- **Contact & Booking Form:** Accessible inquiry form for event bookings, private shows, and general questions.
+- **Self-Contained Local Assets:** All imagery and typography are bundled locally with zero reliance on external image or font CDNs.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Framework:** React
+- **Build Tool:** Vite
+- **Styling:** CSS / Responsive Layout
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- **Node.js** (v18 or higher recommended)
+- **npm**
+
+### Installation & Local Development
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/](https://github.com/)<your-username>/magic-guards-homepage.git
+   cd magic-guards-homepage
