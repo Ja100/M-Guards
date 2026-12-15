@@ -493,9 +493,12 @@ main {
   color: #f1e8c8;
   font-size: 0.9rem;
 }
-
+.footer-sitemap {
+  width : 240px;
+  padding-left : 10px;
+}
 .footer-sitemap ul {
-  margin: 58px 0 0;
+  margin: 18px 0 0;
   padding-left: 20px;
   line-height: 1.32;
 }
@@ -720,9 +723,6 @@ main {
     grid-column: 1 / -1;
   }
 
-  .footer-sitemap ul {
-    margin-top: 30px;
-  }
 
   .footer-details {
     padding-top: 0;

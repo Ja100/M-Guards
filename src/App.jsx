@@ -199,7 +199,7 @@ function App() {
             </section>
 
             <section className="footer-sitemap" id="pricing">
-              <h2>Sitemap</h2>
+              <h2>Quick Links</h2>
               <p className="footer-intro">All our pages</p>
               <ul>
                 <li><a href="#home">Home</a></li>
@@ -211,11 +211,11 @@ function App() {
 
             <section className="footer-details" aria-label="Contact details">
               <BrandMark className="footer-logo" />
-              <a href="tel:+250781234544">
+              <a href="https://wa.me/250792418333?text=Hello%21%20I%20visited%20your%20website%20and%20would%20like%20more%20information." target='_blank'>
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11 11 0 0 0 3.4.5 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17.8 17.8 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .5 3.4 1 1 0 0 1-.2 1z" /></svg>
-                +250 78 123 4544
+                +250 792 418 333
               </a>
-              <a href="mailto:info@email.com">
+              <a href="mailto:info@email.com" target="_blank">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm0 2v.3l9 6.2 9-6.2V7l-9 6.2zM4 17h16V9.7l-7.4 5.1a1 1 0 0 1-1.2 0L4 9.7z" /></svg>
                 info@email.com
               </a>
